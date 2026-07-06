@@ -1,18 +1,3 @@
-# Multi-Agent Research Assistant
-
-## Overview
-
-This is a research and report generation tool that uses four AI agents working in sequence. You give it a topic, the agents break it down, gather information, check for accuracy, and write a final report. It demonstrates agent orchestration patterns—how to structure multiple AI agents to work together with proper handoffs and context passing, not just chaining API calls.
-
-The project has two versions:
-
-
-A simple synchronous version for learning the core logic
-A production-pattern version with job tracking and background task execution
-
-
-Built with Python (FastAPI backend, Streamlit frontend), OpenAI's GPT-4 API, and designed to be interview-ready with clear architecture and explanations.
-
 ## Architecture
 ### System Flow
 
